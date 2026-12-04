@@ -1,12 +1,11 @@
-# PEC3: Visionando el futuro con las gafas de Manovich 
-
-### Recurso de aprendizaje de Cultura Digital 
-
-
-Autor: 
+**PEC3: Visionando el futuro con las gafas de Manovich**  
+Recurso de aprendizaje de Cultura Digital
 
 
-Fecha: 
+Autor: Dámaso Díaz Martín
+
+
+Fecha: 04/12/2026
 
 ![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
