@@ -7,8 +7,10 @@ Autor: Dámaso Díaz Martín
 
 Fecha: 04/12/2026
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
-
+<p align="center">
+  <img src="./img/Bandersnatch.jpg" alt="Cultura Digital" width="48%" />
+  <img src="./img/Twitch.jpg" alt="Cultura Digital" width="48%" />
+</p>
 
 
 ## Planteamiento
