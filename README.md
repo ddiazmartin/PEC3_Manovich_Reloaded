@@ -13,10 +13,20 @@ Fecha: 04/12/2026
 </p>
 
 
-## Planteamiento
+## Inicio: La hibridación. ¿Que es exactamente?
+
+La hibridación es la combinación de distintos medios que nos permiten crear un medio distinto e incluso mejorado. Otra forma de explicarlo es como lo hizo Manovich "Una vez los ordenadores se transformaron en cómodas casas donde habitaban un sinfín de medios simulados y nuevos, es natural esperar que empezarían a generar híbridos" (Manovich, Software Takes Command). Podemos nombrar otro ejemplo para que quede incluso mas claro. Google Maps con su Street Views. Street Views es un híbrido entre la fotografía y las interfaces para la navegación espacial, y permite a los usuarios navegar por un espacio a pie de calle pinchando sobre las flechas que aparecen superpuestas sobre las foto panorámicas (Manovich, 2013).
+
+Y la hibridación de medios. ¿Es parecido a la hibridación? ¿De que trata exactamente? Como comenta Ferran Adell en su articulo, la hibridación de medios es un proceso que amenaza la constitución de cada uno de los elementos por separado. El texto no se entiende igual desde que lo podemos manpipular digitalmente más allá de la tipografía. Lo mismo ocurre con las imágenes y el vídeo, la convivencia entre el vídeo (editado), las imagenes (modificadas) y el texto superpuesto, genera un entorno experiencial totalmente diferente y construido sobre una técnicas de software que permiten una actualización global sobre diferentes tipos de datos. (Ferran Adell, 2014).
+
+En el siguiente apartado vamos a indagar sobre los dos casos que he escogido
+
+- Black Mirror, Bandersnatch
+- Directos de Twitch
+
+Y vamos a observarlo con las gafas de Manovich.
 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 
 ## Re-descubriendo la hibridacion: Caso 1
@@ -32,7 +42,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ### Referencias y Bibliografía
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
+* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC.
+
+* https://multimedia.uoc.edu/blogs/fem/es/remediacio-multimedia-i-hibridacio-dels-mitjans/
 
 
 ----
