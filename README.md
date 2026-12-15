@@ -1,19 +1,20 @@
-**PEC3: Visionando el futuro con las gafas de Manovich**  
-Recurso de aprendizaje de Cultura Digital
-
+# PEC3: Visionando el futuro con las gafas de Manovich: redescubriendo la hibridación
 
 Autor: Dámaso Díaz Martín
 
+Fecha: Diciembre de 2026
 
-Fecha: 04/12/2026
+![Cultura Digital](./img/Imagen%20IA.png)
+<sub>Directo interactivo con estética retro de tele de tubo y VHS</sub>
 
-![Cultura Digital](./img/Bandersnatch.jpg)
+<sub>Nota. Ilustración vectorial (SVG) generada por Claude (Anthropic, 2026) a partir del prompt «una imagen que mezcle Black Mirror: Bandersnatch y Twitch», con una segunda petición para hacerla más retro. Generada el 15 de diciembre de 2026.</sub>
 
 ## Índice
 
 1. [Inicio: La hibridación. ¿Que es exactamente?](#inicio-la-hibridación-que-es-exactamente)
 2. [Black Mirror: Bandersnatch](#black-mirror-bandersnatch)
 3. [Twitch](#twitch)
+4. [Bibliografía](#bibliografía)
 
 
 ## Inicio: La hibridación. ¿Que es exactamente?
@@ -38,9 +39,7 @@ Y vamos a observarlo con las gafas de Manovich.
 
 Es una película interactiva que pertenece a la serie de ciencia ficción **Black Mirror**. Es la prímera película interactiva que estrenó Netflix en el año 2018. La película tiene lugar en 1984 y nos relara la historia de un joven programador que busca adaptar una caótica novela fantástica a un videojuego. Pero a medida que avanza la historia el mundo real y virtual se mezclan y el propio protagonista se lleva a cuestionar su propia realidad. (Xataka, 2018). Ya que es una historia interactiva, el usuario podrá tomar decisiones a lo largo de la película. Tiene dos opciones para elegir y una barra de tiempo, si no escogemos opción de forma aleatoria escogerá una. Tendremos que estar seguros de la decisión escogida, ya que no podremos deshacer la elección. Tendremos que reiniciar toda la película. Igual que un videojuego podremos guardar el progreso para volver a retomarlo.
 
-<p align="center">
-  <img src="./img/black mirror 2.jpg" alt="Cultura Digital" width="75%" />
-</p>
+![Cultura Digital](./img/black%20mirror%202.jpg)
 
 Netflix. (2018). Black Mirror: Bandersnatch [Fotograma]. Obtenido de Xataka.
 
@@ -61,7 +60,7 @@ Twitch es una plataforma de streaming que aparecio en 2011 y que está enfocada 
 
 
 
-### Referencias y Bibliografía
+### Bibliografía
 
 * Manovich, L. [Lev Manovich] (2013). *El Software toma el mando*. Editorial UOC.
 
@@ -70,6 +69,8 @@ Twitch es una plataforma de streaming que aparecio en 2011 y que está enfocada 
 * Pérez, E. [Enrique Pérez] (2018, 28 de diciembre). 'Black Mirror: Bandersnatch' es la primera "película interactiva" de Netflix: así funciona. *Xataka*. https://www.xataka.com/cine-y-tv/black-mirror-bandersnatch-primera-pelicula-interactiva-netflix-asi-funciona
 
 * Fenández, Y. [Yúbal Fernández] (2022, 19 de junio). Twitch: qué es, cómo funciona y TODO para sacarle el máximo partido. *Xataka*. https://www.xataka.com/basics/twitch-que-como-funciona-todo-para-sacarle-maximo-partido
+
+* Anthropic. (2026). Claude (Claude Sonnet 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai
 
 
 ----
