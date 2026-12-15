@@ -29,9 +29,15 @@ Y vamos a observarlo con las gafas de Manovich.
 
 
 
-## Re-descubriendo la hibridacion: Caso 1
+## Black Mirror: Bandersnatch
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### ¿Que es?
+
+Es una película interactiva que pertenece a la serie de ciencia ficción **Black Mirror**. Es la prímera película interactiva que estrenó Netflix en el año 2018. La película tiene lugar en 1984 y nos relara la historia de un joven programador que busca adaptar una caótica novela fantástica a un videojuego. Pero a medida que avanza la historia el mundo real y virtual se mezclan y el propio protagonista se lleva a cuestionar su propia realidad. (Xataka, 2018). Ya que es una historia interactiva, el usuario podrá tomar decisiones a lo largo de la película. Tiene dos opciones para elegir y una barra de tiempo, si no escogemos opción de forma aleatoria escogerá una. Tendremos que estar seguros de la decisión escogida, ya que no podremos deshacer la elección. Tendremos que reiniciar toda la película. Igual que un videojuego podremos guardar el progreso para volver a retomarlo.
+
+### ¿Que hibridación se puede identificar en este caso segun Manovich?
+
+
 
 
 
@@ -45,6 +51,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 * Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC.
 
 * https://multimedia.uoc.edu/blogs/fem/es/remediacio-multimedia-i-hibridacio-dels-mitjans/
+
+* https://www.xataka.com/cine-y-tv/black-mirror-bandersnatch-primera-pelicula-interactiva-netflix-asi-funciona
 
 
 ----
