@@ -7,10 +7,7 @@ Autor: Dámaso Díaz Martín
 
 Fecha: 04/12/2026
 
-<p align="center">
-  <img src="./img/Bandersnatch.jpg" alt="Cultura Digital" width="48%" />
-  <img src="./img/Twitch.jpg" alt="Cultura Digital" width="48%" />
-</p>
+![Cultura Digital](./img/Bandersnatch.jpg)
 
 ## Índice
 
@@ -40,6 +37,12 @@ Y vamos a observarlo con las gafas de Manovich.
 ### ¿Que es?
 
 Es una película interactiva que pertenece a la serie de ciencia ficción **Black Mirror**. Es la prímera película interactiva que estrenó Netflix en el año 2018. La película tiene lugar en 1984 y nos relara la historia de un joven programador que busca adaptar una caótica novela fantástica a un videojuego. Pero a medida que avanza la historia el mundo real y virtual se mezclan y el propio protagonista se lleva a cuestionar su propia realidad. (Xataka, 2018). Ya que es una historia interactiva, el usuario podrá tomar decisiones a lo largo de la película. Tiene dos opciones para elegir y una barra de tiempo, si no escogemos opción de forma aleatoria escogerá una. Tendremos que estar seguros de la decisión escogida, ya que no podremos deshacer la elección. Tendremos que reiniciar toda la película. Igual que un videojuego podremos guardar el progreso para volver a retomarlo.
+
+<p align="center">
+  <img src="./img/black mirror 2.jpg" alt="Cultura Digital" width="75%" />
+</p>
+
+Netflix. (2018). Black Mirror: Bandersnatch [Fotograma]. Obtenido de Xataka.
 
 ### ¿Que hibridación se puede identificar en este caso segun Manovich?
 
