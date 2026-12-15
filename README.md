@@ -14,8 +14,8 @@ Fecha: 04/12/2026
 
 ## Índice
 
-1. [Inicio: La hibridación. ¿Que es exactamente?](#inicio:-La-hibridación.-¿que-es-exactamente?)
-2. [Black Mirror: Bandersnatch](#black-mirror:-bandersnatch)
+1. [Inicio: La hibridación. ¿Que es exactamente?](#inicio-la-hibridación-que-es-exactamente)
+2. [Black Mirror: Bandersnatch](#black-mirror-bandersnatch)
 3. [Twitch](#twitch)
 
 
@@ -60,13 +60,13 @@ Twitch es una plataforma de streaming que aparecio en 2011 y que está enfocada 
 
 ### Referencias y Bibliografía
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC.
+* Manovich, L. [Lev Manovich] (2013). *El Software toma el mando*. Editorial UOC.
 
-* https://multimedia.uoc.edu/blogs/fem/es/remediacio-multimedia-i-hibridacio-dels-mitjans/
+* Adell, F. [Ferran Adell] (2014, 16 de abril). Remediación, multimedia e hibridación de los medios. *Multimedia UOC*. https://multimedia.uoc.edu/blogs/fem/es/remediacio-multimedia-i-hibridacio-dels-mitjans/
 
-* https://www.xataka.com/cine-y-tv/black-mirror-bandersnatch-primera-pelicula-interactiva-netflix-asi-funciona
+* Pérez, E. [Enrique Pérez] (2018, 28 de diciembre). 'Black Mirror: Bandersnatch' es la primera "película interactiva" de Netflix: así funciona. *Xataka*. https://www.xataka.com/cine-y-tv/black-mirror-bandersnatch-primera-pelicula-interactiva-netflix-asi-funciona
 
-* https://www.xataka.com/basics/twitch-que-como-funciona-todo-para-sacarle-maximo-partido
+* Fenández, Y. [Yúbal Fernández] (2022, 19 de junio). Twitch: qué es, cómo funciona y TODO para sacarle el máximo partido. *Xataka*. https://www.xataka.com/basics/twitch-que-como-funciona-todo-para-sacarle-maximo-partido
 
 
 ----
