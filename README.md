@@ -12,6 +12,12 @@ Fecha: 04/12/2026
   <img src="./img/Twitch.jpg" alt="Cultura Digital" width="48%" />
 </p>
 
+## Índice
+
+1. [Inicio: La hibridación. ¿Que es exactamente?](#inicio:-La-hibridación.-¿que-es-exactamente?)
+2. [Black Mirror: Bandersnatch](#black-mirror:-bandersnatch)
+3. [Twitch](#twitch)
+
 
 ## Inicio: La hibridación. ¿Que es exactamente?
 
@@ -41,9 +47,15 @@ Es una película interactiva que pertenece a la serie de ciencia ficción **Blac
 
 
 
-## Re-descubriendo la hibridacion: Caso 2
+## Twitch
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### ¿Que es?
+
+Twitch es una plataforma de streaming que aparecio en 2011 y que está enfocada a videojuegos. Pertenece a Amazon desde el año 2014. También hay contenido de todo tipo. Como puede ser los Charlando "Just Chatting" e IRL "In Real Life" (viajes, eventos, conversaciones, podcasts, música). Cada directo de Twitch tiene un chat general donde los usuarios que entren a este streaming pueden comentar y reaccionar con la persona que está haciendo el directo y los demas usuarios que se encuentran viendo el streaming. En el mismo streaming, el streamer, pueden tener a otros usuarios con permisos para poder gestionar el mismo directo. Para que se entienda. Como si fuera un ayudante. Para ayudarle con el mismo directo. Poniendo encuestas e incluso apuestas, queda aclarar (que sin dinero real). Son puntos que ganas para luego canjearlos en el mismo streaming para tener algun privilegio, mandar un mensaje y que el streamer lo lea. ETC...
+
+### ¿Que hibridación se puede identificar en este caso segun Manovich?
+
+
 
 
 ### Referencias y Bibliografía
@@ -53,6 +65,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 * https://multimedia.uoc.edu/blogs/fem/es/remediacio-multimedia-i-hibridacio-dels-mitjans/
 
 * https://www.xataka.com/cine-y-tv/black-mirror-bandersnatch-primera-pelicula-interactiva-netflix-asi-funciona
+
+* https://www.xataka.com/basics/twitch-que-como-funciona-todo-para-sacarle-maximo-partido
 
 
 ----
