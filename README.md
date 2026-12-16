@@ -41,7 +41,7 @@ Es una película interactiva que pertenece a la serie de ciencia ficción **Blac
 
 ![Cultura Digital](./img/black%20mirror%202.jpg)
 
-Netflix. (2018). Black Mirror: Bandersnatch [Fotograma]. Obtenido de Xataka.
+<sub>Netflix. (2018). Black Mirror: Bandersnatch [Fotograma]. Obtenido de Xataka.</sub>
 
 ### ¿Que hibridación se puede identificar en este caso segun Manovich?
 
@@ -56,6 +56,8 @@ Netflix. (2018). Black Mirror: Bandersnatch [Fotograma]. Obtenido de Xataka.
 Twitch es una plataforma de streaming que aparecio en 2011 y que está enfocada a videojuegos. Pertenece a Amazon desde el año 2014. También hay contenido de todo tipo. Como puede ser los Charlando "Just Chatting" e IRL "In Real Life" (viajes, eventos, conversaciones, podcasts, música). Cada directo de Twitch tiene un chat general donde los usuarios que entren a este streaming pueden comentar y reaccionar con la persona que está haciendo el directo y los demas usuarios que se encuentran viendo el streaming. En el mismo streaming, el streamer, pueden tener a otros usuarios con permisos para poder gestionar el mismo directo. Para que se entienda. Como si fuera un ayudante. Para ayudarle con el mismo directo. Poniendo encuestas e incluso apuestas, queda aclarar (que sin dinero real). Son puntos que ganas para luego canjearlos en el mismo streaming para tener algun privilegio, mandar un mensaje y que el streamer lo lea. ETC...
 
 ### ¿Que hibridación se puede identificar en este caso segun Manovich?
+
+### Opinión personal
 
 
 
