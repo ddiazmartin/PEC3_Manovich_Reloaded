@@ -128,7 +128,7 @@ En este proyecto se ha usado **Claude** para generar la primera imagen, que comp
 
 ## Licencia
 
-Esta obra se encuentra con una licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0).
-Se permite la generación de obras derivadas siempre que no se haga un uso comercial y se mantenga la misma licencia al compartirla.
+Este proyecto se encuentra con una licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
+Se permite compartir, copiar y adaptar el material, siempre que se atribuya la autoría original y las obras derivadas se distribuyan bajo la misma licencia.
 
-URL a la licencia: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
+URL a la licencia: https://creativecommons.org/licenses/by-sa/4.0/deed.es
