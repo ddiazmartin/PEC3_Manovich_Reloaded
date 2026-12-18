@@ -105,9 +105,18 @@ Quiero añadir que los dos casos demuestran que la hibridación no consiste sola
 
 * Pérez, E. [Enrique Pérez] (2018, 28 de diciembre). 'Black Mirror: Bandersnatch' es la primera "película interactiva" de Netflix: así funciona. *Xataka*. https://www.xataka.com/cine-y-tv/black-mirror-bandersnatch-primera-pelicula-interactiva-netflix-asi-funciona
 
-* Fenández, Y. [Yúbal Fernández] (2022, 19 de junio). Twitch: qué es, cómo funciona y TODO para sacarle el máximo partido. *Xataka*. https://www.xataka.com/basics/twitch-que-como-funciona-todo-para-sacarle-maximo-partido
+* Fernández, Y. [Yúbal Fernández] (2022, 19 de junio). Twitch: qué es, cómo funciona y TODO para sacarle el máximo partido. *Xataka*. https://www.xataka.com/basics/twitch-que-como-funciona-todo-para-sacarle-maximo-partido
 
 * Anthropic. (2026). Claude (Claude Sonnet 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai
+
+* Albertini. (2018, 28 de diciembre). 'Black Mirror: Bandersnatch' es más interesante por su propuesta interactiva que por su convencional historia. *Xataka*. https://www.xataka.com/cine-y-tv/black-mirror-bandersnatch-interesante-su-propuesta-interactiva-que-su-convencional-historia
+
+* Cañedo, S. (2019, 2 de enero). Black Mirror: Bandersnatch, la película en la que tú decides el final que está desquiciando a los espectadores de Netflix. *Telva*. https://www.telva.com/estilo-vida/2019/01/02/5c2c812502136ecaa28b457d.html
+
+* Twitch. (2022). Empleo en Twitch. https://careers.twitch.com/es-es/
+
+* Quartz. (2019, 13 de noviembre). Twitch grows as non-gamer live-streaming expands on the platform. *Quartz*. https://qz.com/1747158/twitch-grows-as-non-gamer-live-streaming-expands-on-the-platform
+
 
 
 ----
