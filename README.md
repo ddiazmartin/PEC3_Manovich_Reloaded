@@ -30,8 +30,6 @@ En el siguiente apartado vamos a indagar sobre los dos casos que he escogido
 Y vamos a observarlo con las gafas de Manovich.
 
 
-
-
 ## Black Mirror: Bandersnatch
 
 ### ¿Que es?
@@ -48,6 +46,11 @@ Es una película interactiva que pertenece a la serie de ciencia ficción **Blac
 He querido analizar **Black Mirror: Bandersnatch**, ya que en este caso vemos que es un proceso de la hibridación de medios gracias a lo que Manovich llama "softwarización". La traducción de las tecnologías de medios a código informático (Manovich, 2013). Lo que permite que existan estas decisiones y ramas narrativas es que la película no existe como un archivo de vídeo cerrado y lineal, sino como una estructura de datos que se ejecuta en tiempo real dentro de la propia plataforma. Esto transforma el papel de la audiencia, que deja de ser un mero espectador sentado en el sofá para convertirse en un participante activo que construye el relato según sus propias decisiones.
 
 En este caso no nos encontramos ante un producto multimedia. En la multimedia, "los contenidos de cada medio aparecen uno junto al otro" mantenidos en marcos o visores independientes (Manovich, 2013). Por ejemplo, en el cine sería un DVD interactivo antiguo, donde el vídeo se pausaba por completo para mostrar una pantalla con un menú estático de texto para hacer clic. En este caso se da una hibridación en toda regla porque "las interfaces, técnicas y en última instancia las presuposiciones más básicas de los diversos formatos, se unen y dan pie a nuevas gestalts" (Manovich, 2013). El sistema de elección no es un añadido a la pantalla, forma parte del propio flujo audiovisual. Mientras que la barra de tiempo avanza para tomar una decisión, la música de fondo continúa y los personajes mantienen la tensión sin cortar la emisión.
+
+<sub>Ejemplo de escena donde hay toma de decisiones</sub>
+
+![Cultura Digital](./img/Toma%20de%20decisiones%20black%20mirror.jpg)
+<sub>Nota. Tomado de [Black Mirror: Bandersnatch, la película en la que tú decides el final que está desquiciando a los espectadores de Netflix] [Captura de pantalla], por Sandra Cañedo, 2019, Telva (https://www.telva.com/estilo-vida/2019/01/02/5c2c812502136ecaa28b457d.html).</sub>
 
 Conecta directamente con el concepto de remezclabilidad profunda (deep remixability). Manovich dice que la revolución del software no consiste solo en combinar contenidos, sino en remezclar "las propias técnicas, herramientas e interfaces de medios que antes no tenían relación" (Manovich, 2013).
 
