@@ -4,9 +4,8 @@ Autor: Dámaso Díaz Martín
 
 Fecha: Diciembre de 2026
 
-![Cultura Digital](./img/Imagen%20IA.png)
 <sub>Directo interactivo con estética retro de tele de tubo y VHS</sub>
-
+![Cultura Digital](./img/Imagen%20IA.png)
 <sub>Nota. Ilustración vectorial (SVG) generada por Claude (Anthropic, 2026) a partir del prompt «una imagen que mezcle Black Mirror: Bandersnatch y Twitch», con una segunda petición para hacerla más retro. Generada el 15 de diciembre de 2026.</sub>
 
 ## Índice
@@ -45,7 +44,8 @@ Es una película interactiva que pertenece a la serie de ciencia ficción **Blac
 
 ### ¿Que hibridación se puede identificar en este caso segun Manovich?
 
-![Cultura Digital](./img/ramas%20black%20mirror.jpg)
+
+
 
 
 
