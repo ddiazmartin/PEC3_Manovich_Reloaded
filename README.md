@@ -2,6 +2,8 @@
 
 Autor: Dámaso Díaz Martín
 
+Asignatura: Cultura Digital
+
 Fecha: Diciembre de 2026
 
 <sub>Directo interactivo con estética retro de tele de tubo y VHS</sub>
