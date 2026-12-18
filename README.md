@@ -31,8 +31,8 @@ Y la hibridación de medios. ¿Es parecido a la hibridación? ¿De que trata exa
 
 En el siguiente apartado vamos a indagar sobre los dos casos que he escogido
 
-- Black Mirror, Bandersnatch
-- Directos de Twitch
+- **Black Mirror, Bandersnatch**
+- **Directos de Twitch**
 
 Y vamos a observarlo con las gafas de Manovich.
 
@@ -70,9 +70,9 @@ Este caso sirve como ejemplo sobre la evolución cultural en la era digital que 
 
 ### ¿Que es?
 
-Twitch es una plataforma de streaming que apareció en 2011 y que está enfocada a los videojuegos, pertenece a Amazon desde el año 2014. También hay contenido de todo tipo, como pueden ser las secciones "Charlando" (Just Chatting) e IRL (In Real Life) que pueden ser como viajes, eventos, conversaciones, pódcasts, música.
+**Twitch** es una plataforma de streaming que apareció en 2011 y que está enfocada a los videojuegos, pertenece a Amazon desde el año 2014. También hay contenido de todo tipo, como pueden ser las secciones "Charlando" (Just Chatting) e IRL (In Real Life) que pueden ser como viajes, eventos, conversaciones, pódcasts, música.
 
-En cada directo de Twitch tiene un chat general donde los usuarios que entran a la emisión pueden comentar y reaccionar tanto con la persona que está haciendo el directo como con los demás usuarios que lo están viendo. En el mismo streaming, el streamer puede tener a otros usuarios con permisos para ayudarle a gestionar el directo. Para que se entienda, son como sus ayudantes. Le pueden ayudar como por ejemplo, poniendo encuestas e incluso predicciones o apuestas (aclarando que son sin dinero real, sino con puntos que ganas para luego canjearlos en el propio streaming y tener algún privilegio, como mandar un mensaje destacado para que el streamer lo lea, etc).
+En cada directo de **Twitch** tiene un chat general donde los usuarios que entran a la emisión pueden comentar y reaccionar tanto con la persona que está haciendo el directo como con los demás usuarios que lo están viendo. En el mismo streaming, el streamer puede tener a otros usuarios con permisos para ayudarle a gestionar el directo. Para que se entienda, son como sus ayudantes. Le pueden ayudar como por ejemplo, poniendo encuestas e incluso predicciones o apuestas (aclarando que son sin dinero real, sino con puntos que ganas para luego canjearlos en el propio streaming y tener algún privilegio, como mandar un mensaje destacado para que el streamer lo lea, etc).
 
 <sub>Oficinas de Twitch</sub>
 
@@ -81,7 +81,7 @@ En cada directo de Twitch tiene un chat general donde los usuarios que entran a 
 
 ### ¿Que hibridación se puede identificar en este caso segun Manovich?
 
-He querido analizar **Twitch** porque me parece el ejemplo perfecto de lo que Manovich llama hibridación de medios. Cualquiera que use Twitch sabe que no se trata solo de ver a alguien hablar en directo, sino de todo lo que pasa a la vez en pantalla (emisión de vídeo, la gente hablando por el chat, las alertas que aparecen en pantalla cuando hay alguien se suscribe e incluso las encuestas). Twitch junta dos cosas que antes iban por separado. La televisión de toda la vida (broadcasting) y la mensajería instantánea en grupo, como si fuera un chat de WhatsApp o Discord. Toda esta mezcla es posible por lo que Manovich llama "softwarización" (Manovich, 2013).
+He querido analizar **Twitch** porque me parece el ejemplo perfecto de lo que Manovich llama hibridación de medios. Cualquiera que use **Twitch** sabe que no se trata solo de ver a alguien hablar en directo, sino de todo lo que pasa a la vez en pantalla (emisión de vídeo, la gente hablando por el chat, las alertas que aparecen en pantalla cuando hay alguien se suscribe e incluso las encuestas). **Twitch** junta dos cosas que antes iban por separado. La televisión de toda la vida (broadcasting) y la mensajería instantánea en grupo, como si fuera un chat de WhatsApp o Discord. Toda esta mezcla es posible por lo que Manovich llama "softwarización" (Manovich, 2013).
 
 Lo primero que hay que tener claro, es la diferencia entre multimedia e hibridación. Manovich dice que no es lo mismo. "En documentos y aplicaciones interactivas multimedia, los contenidos de cada medio aparecen un junto al otro" (Manovich, 2013). La multimedia consiste simplemente en colocar dos o más medios uno al lado del otro, pero mantienen sus diferencias. Un ejemplo para que se entienda mejor podría ser. Te encuentras en una página web donde estás leyendo un artículo y justamente al lado tienes un vídeo de publicidad que está insertado en la página.
 
@@ -90,17 +90,17 @@ Lo primero que hay que tener claro, es la diferencia entre multimedia e hibridac
 ![Cultura Digital](./img/Directo%20de%20Twitch.jpg)
 <sub>Nota. Tomado de [El futuro de las retransmisiones en directo, para bien o para mal, depende de Twitch.] [Captura de pantalla], por Amrita Khalid, 2022, Quartz (https://qz.com/1747158/twitch-grows-as-non-gamer-live-streaming-expands-on-the-platform).</sub>
 
-Lo que pasa con Twitch es una clara hibridación. Manovich explica que los híbridos aparecen cuando "las técnicas, las interfaces y las formas de trabajar de distintos medios se fusionan para crear una experiencia totalmente nueva, el lo llama gestalt" (Manovich, 2013). En Twitch, el chat no está puesto de adorno al lado de la pantalla. Lo que escriben los usuarios, los emoticonos que mandan o las preguntas que hacen permiten interactuar con la persona que está realizando el directo (streamer). La propia emisión es lo que marca de lo que se habla en el chat. No se puede separar la emisión y el chat sin romper la esencia de Twitch.
+Lo que pasa con **Twitch** es una clara hibridación. Manovich explica que los híbridos aparecen cuando "las técnicas, las interfaces y las formas de trabajar de distintos medios se fusionan para crear una experiencia totalmente nueva, el lo llama gestalt" (Manovich, 2013). En **Twitch**, el chat no está puesto de adorno al lado de la pantalla. Lo que escriben los usuarios, los emoticonos que mandan o las preguntas que hacen permiten interactuar con la persona que está realizando el directo (streamer). La propia emisión es lo que marca de lo que se habla en el chat. No se puede separar la emisión y el chat sin romper la esencia de **Twitch**.
 
-Todo esto conecta con el concepto de remezclabilidad profunda o "deep remixability". Pensamos en la remezcla como combinar contenidos, como cuando cogemos una canción y se le pone voz de otra persona. Pero Manovich explica que con el software no solo remezclamos contenidos, sino "las propias técnicas, herramientas e interfaces de medios que antes no tenían relación" (Manovich, 2013). En Twitch esto se ve claro. No se remezcla solo vídeo y texto, sino la técnica de realización televisiva en directo (el manejo de las cámaras, micrófonos o cambios de escena) con las herramientas de software social (las menciones, los emoticonos o las alertas visuales que aparecen en pantalla). El chat deja de ser un texto secundario y se convierte en una herramienta.
+Todo esto conecta con el concepto de remezclabilidad profunda o "deep remixability". Pensamos en la remezcla como combinar contenidos, como cuando cogemos una canción y se le pone voz de otra persona. Pero Manovich explica que con el software no solo remezclamos contenidos, sino "las propias técnicas, herramientas e interfaces de medios que antes no tenían relación" (Manovich, 2013). En **Twitch** esto se ve claro. No se remezcla solo vídeo y texto, sino la técnica de realización televisiva en directo (el manejo de las cámaras, micrófonos o cambios de escena) con las herramientas de software social (las menciones, los emoticonos o las alertas visuales que aparecen en pantalla). El chat deja de ser un texto secundario y se convierte en una herramienta.
 
-Para acabar este caso, quiero continuar con lo siguiente. Este proceso nos lleva a la conclusión a la que llega Manovich sobre la creación de una "nueva especie de medios" (Manovich, 2013). Frente a la idea típica de la convergencia, la hibridación demuestra que el software como un ecosistema donde los medios interactúan y mutan. Twitch es un ejemplo de esto. Un nuevo producto que no es simplemente una suma de televisión más chat. Si no, una nueva cultura que puede existir dentro del entorno digital.
+Para acabar este caso, quiero continuar con lo siguiente. Este proceso nos lleva a la conclusión a la que llega Manovich sobre la creación de una "nueva especie de medios" (Manovich, 2013). Frente a la idea típica de la convergencia, la hibridación demuestra que el software como un ecosistema donde los medios interactúan y mutan. **Twitch** es un ejemplo de esto. Un nuevo producto que no es simplemente una suma de televisión más chat. Si no, una nueva cultura que puede existir dentro del entorno digital.
 
 ## Opinión personal
 
-Desde mi punto de vista, analizar los dos casos anteriores me permite comprender la teoría de Manovich sobre la "softwarización" de los medios. Lo que me ha parecido más impactante de los casos es como el software ha transformado por completo el rol del espectador. En los 80 por ejemplo, en el cine o la televisión, nuestra posición era totalmente pasiva. Solo teníamos que recibir el contenido lineal y consumirlo. Tanto la forma de interactuar en un chat en directo de un streamer como la toma de decisiones de Bandersnatch, pasamos de ser espectadores a participantes que influimos en la experiencia.
+Desde mi punto de vista, analizar los dos casos anteriores me permite comprender la teoría de Manovich sobre la "softwarización" de los medios. Lo que me ha parecido más impactante de los casos es como el software ha transformado por completo el rol del espectador. En los 90 por ejemplo, en el cine o la televisión, nuestra posición era totalmente pasiva. Solo teníamos que recibir el contenido lineal y consumirlo. Tanto la forma de interactuar en un chat en directo de un streamer como la toma de decisiones de Bandersnatch, pasamos de ser espectadores a participantes que influimos en la experiencia.
 
-Quiero añadir que los dos casos demuestran que la hibridación no consiste solamente en una acumulación de medios. Twitch no es una pantalla de televisión pegada a un chat de texto, ni Bandersnatch es una película pausada con un menú flotante. En los dos casos, las interfaces y las lógicas del software se integran de tal manera que resulta imposible separar la parte interactiva sin destruir la obra.
+Quiero añadir que los dos casos demuestran que la hibridación no consiste solamente en una acumulación de medios. **Twitch** no es una pantalla de televisión pegada a un chat de texto, ni **Bandersnatch** es una película pausada con un menú flotante. En los dos casos, las interfaces y las lógicas del software se integran de tal manera que resulta imposible separar la parte interactiva sin destruir la obra.
 
 ## Bibliografía
 
