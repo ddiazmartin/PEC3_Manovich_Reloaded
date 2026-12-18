@@ -57,12 +57,15 @@ Twitch es una plataforma de streaming que apareció en 2011 y que está enfocada
 
 En cada directo de Twitch tiene un chat general donde los usuarios que entran a la emisión pueden comentar y reaccionar tanto con la persona que está haciendo el directo como con los demás usuarios que lo están viendo. En el mismo streaming, el streamer puede tener a otros usuarios con permisos para ayudarle a gestionar el directo. Para que se entienda, son como sus ayudantes. Le pueden ayudar como por ejemplo, poniendo encuestas e incluso predicciones o apuestas (aclarando que son sin dinero real, sino con puntos que ganas para luego canjearlos en el propio streaming y tener algún privilegio, como mandar un mensaje destacado para que el streamer lo lea, etc).
 
+![Cultura Digital](./img/Twitch.jpg)
 
 ### ¿Que hibridación se puede identificar en este caso segun Manovich?
 
 He querido analizar **Twitch** porque me parece el ejemplo perfecto de lo que Manovich llama hibridación de medios. Cualquiera que use Twitch sabe que no se trata solo de ver a alguien hablar en directo, sino de todo lo que pasa a la vez en pantalla (emisión de vídeo, la gente hablando por el chat, las alertas que aparecen en pantalla cuando hay alguien se suscribe e incluso las encuestas). Twitch junta dos cosas que antes iban por separado. La televisión de toda la vida (broadcasting) y la mensajería instantánea en grupo, como si fuera un chat de WhatsApp o Discord. Toda esta mezcla es posible por lo que Manovich llama "softwarización" (Manovich, 2013).
 
 Lo primero que hay que tener claro, es la diferencia entre multimedia e hibridación. Manovich dice que no es lo mismo. "En documentos y aplicaciones interactivas multimedia, los contenidos de cada medio aparecen un junto al otro" (Manovich, 2013). La multimedia consiste simplemente en colocar dos o más medios uno al lado del otro, pero mantienen sus diferencias. Un ejemplo para que se entienda mejor podría ser. Te encuentras en una página web donde estás leyendo un artículo y justamente al lado tienes un vídeo de publicidad que está insertado en la página.
+
+
 
 Lo que pasa con Twitch es una clara hibridación. Manovich explica que los híbridos aparecen cuando "las técnicas, las interfaces y las formas de trabajar de distintos medios se fusionan para crear una experiencia totalmente nueva, el lo llama gestalt" (Manovich, 2013). En Twitch, el chat no está puesto de adorno al lado de la pantalla. Lo que escriben los usuarios, los emoticonos que mandan o las preguntas que hacen permiten interactuar con la persona que está realizando el directo (streamer). La propia emisión es lo que marca de lo que se habla en el chat. No se puede separar la emisión y el chat sin romper la esencia de Twitch.
 
