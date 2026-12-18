@@ -1,10 +1,12 @@
 # PEC3: Visionando el futuro con las gafas de Manovich: redescubriendo la hibridación
 
-Autor: Dámaso Díaz Martín
+**Autor:** Dámaso Díaz Martín
 
-Asignatura: Cultura Digital
+**Universidad:** UOC (Universitat Oberta Catalunya)
 
-Fecha: Diciembre de 2026
+**Asignatura:** Cultura Digital
+
+**Fecha:** Diciembre de 2026
 
 <sub>Directo interactivo con estética retro de tele de tubo y VHS</sub>
 ![Cultura Digital](./img/Imagen%20IA.png)
@@ -17,6 +19,8 @@ Fecha: Diciembre de 2026
 3. [Twitch](#twitch)
 4. [Bibliografía](#bibliografía)
 5. [Opinión personal](#opinión-personal)
+6. [¿Cómo se ha usado la IA?](#cómo-se-ha-usado-la-ia)
+7. [Licencia](#licencia)
 
 
 ## Inicio: La hibridación. ¿Que es exactamente?
@@ -92,14 +96,13 @@ Todo esto conecta con el concepto de remezclabilidad profunda o "deep remixabili
 
 Para acabar este caso, quiero continuar con lo siguiente. Este proceso nos lleva a la conclusión a la que llega Manovich sobre la creación de una "nueva especie de medios" (Manovich, 2013). Frente a la idea típica de la convergencia, la hibridación demuestra que el software como un ecosistema donde los medios interactúan y mutan. Twitch es un ejemplo de esto. Un nuevo producto que no es simplemente una suma de televisión más chat. Si no, una nueva cultura que puede existir dentro del entorno digital.
 
-### Opinión personal
+## Opinión personal
 
 Desde mi punto de vista, analizar los dos casos anteriores me permite comprender la teoría de Manovich sobre la "softwarización" de los medios. Lo que me ha parecido más impactante de los casos es como el software ha transformado por completo el rol del espectador. En los 80 por ejemplo, en el cine o la televisión, nuestra posición era totalmente pasiva. Solo teníamos que recibir el contenido lineal y consumirlo. Tanto la forma de interactuar en un chat en directo de un streamer como la toma de decisiones de Bandersnatch, pasamos de ser espectadores a participantes que influimos en la experiencia.
 
 Quiero añadir que los dos casos demuestran que la hibridación no consiste solamente en una acumulación de medios. Twitch no es una pantalla de televisión pegada a un chat de texto, ni Bandersnatch es una película pausada con un menú flotante. En los dos casos, las interfaces y las lógicas del software se integran de tal manera que resulta imposible separar la parte interactiva sin destruir la obra.
 
-
-### Bibliografía
+## Bibliografía
 
 * Manovich, L. [Lev Manovich] (2013). *El Software toma el mando*. Editorial UOC.
 
@@ -119,11 +122,11 @@ Quiero añadir que los dos casos demuestran que la hibridación no consiste sola
 
 * Quartz. (2019, 13 de noviembre). Twitch grows as non-gamer live-streaming expands on the platform. *Quartz*. https://qz.com/1747158/twitch-grows-as-non-gamer-live-streaming-expands-on-the-platform
 
-### ¿Cómo se ha usado la IA?
+## ¿Cómo se ha usado la IA?
 
 En este proyecto se ha usado **Claude** para generar la primera imagen, que comparte ideas tanto de **Black Mirror: Bandersnatch** como de **Twitch**. También se ha usado **Gemini** para revisar que estuvieran correctas las citaciones y las referencias bibliográficas. Y para terminar, se ha usado para la correción ortográfica del proyecto.
 
-### Licencia
+## Licencia
 
 Esta obra se encuentra con una licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0).
 Se permite la generación de obras derivadas siempre que no se haga un uso comercial y se mantenga la misma licencia al compartirla.
