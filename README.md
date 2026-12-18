@@ -65,7 +65,7 @@ He querido analizar **Twitch** porque me parece el ejemplo perfecto de lo que Ma
 
 Lo primero que hay que tener claro, es la diferencia entre multimedia e hibridación. Manovich dice que no es lo mismo. "En documentos y aplicaciones interactivas multimedia, los contenidos de cada medio aparecen un junto al otro" (Manovich, 2013). La multimedia consiste simplemente en colocar dos o más medios uno al lado del otro, pero mantienen sus diferencias. Un ejemplo para que se entienda mejor podría ser. Te encuentras en una página web donde estás leyendo un artículo y justamente al lado tienes un vídeo de publicidad que está insertado en la página.
 
-
+![Cultura Digital](./img/Directo%20de%20Twitch.jpg)
 
 Lo que pasa con Twitch es una clara hibridación. Manovich explica que los híbridos aparecen cuando "las técnicas, las interfaces y las formas de trabajar de distintos medios se fusionan para crear una experiencia totalmente nueva, el lo llama gestalt" (Manovich, 2013). En Twitch, el chat no está puesto de adorno al lado de la pantalla. Lo que escriben los usuarios, los emoticonos que mandan o las preguntas que hacen permiten interactuar con la persona que está realizando el directo (streamer). La propia emisión es lo que marca de lo que se habla en el chat. No se puede separar la emisión y el chat sin romper la esencia de Twitch.
 
