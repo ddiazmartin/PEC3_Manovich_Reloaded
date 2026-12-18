@@ -14,6 +14,7 @@ Fecha: Diciembre de 2026
 2. [Black Mirror: Bandersnatch](#black-mirror-bandersnatch)
 3. [Twitch](#twitch)
 4. [Bibliografía](#bibliografía)
+5. [Opinión personal](#opinión-personal)
 
 
 ## Inicio: La hibridación. ¿Que es exactamente?
@@ -91,7 +92,9 @@ Para acabar este caso, quiero continuar con lo siguiente. Este proceso nos lleva
 
 ### Opinión personal
 
+Desde mi punto de vista, analizar los dos casos anteriores me permite comprender la teoría de Manovich sobre la "softwarización" de los medios. Lo que me ha parecido más impactante de los casos es como el software ha transformado por completo el rol del espectador. En los 80 por ejemplo, en el cine o la televisión, nuestra posición era totalmente pasiva. Solo teníamos que recibir el contenido lineal y consumirlo. Tanto la forma de interactuar en un chat en directo de un streamer como la toma de decisiones de Bandersnatch, pasamos de ser espectadores a participantes que influimos en la experiencia.
 
+Quiero añadir que los dos casos demuestran que la hibridación no consiste solamente en una acumulación de medios. Twitch no es una pantalla de televisión pegada a un chat de texto, ni Bandersnatch es una película pausada con un menú flotante. En los dos casos, las interfaces y las lógicas del software se integran de tal manera que resulta imposible separar la parte interactiva sin destruir la obra.
 
 
 ### Bibliografía
