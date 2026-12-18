@@ -119,8 +119,13 @@ Quiero añadir que los dos casos demuestran que la hibridación no consiste sola
 
 * Quartz. (2019, 13 de noviembre). Twitch grows as non-gamer live-streaming expands on the platform. *Quartz*. https://qz.com/1747158/twitch-grows-as-non-gamer-live-streaming-expands-on-the-platform
 
+### ¿Cómo se ha usado la IA?
 
+En este proyecto se ha usado **Claude** para generar la primera imagen, que comparte ideas tanto de **Black Mirror: Bandersnatch** como de **Twitch**. También se ha usado **Gemini** para revisar que estuvieran correctas las citaciones y las referencias bibliográficas. Y para terminar, se ha usado para la correción ortográfica del proyecto.
 
-----
+### Licencia
 
-Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0. Imágenes CC BY [Tubik studio](https://blog.tubikstudio.com/how-to-create-original-flat-illustrations-designers-tips/) 
+Esta obra se encuentra con una licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0).
+Se permite la generación de obras derivadas siempre que no se haga un uso comercial y se mantenga la misma licencia al compartirla.
+
+URL a la licencia:https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
